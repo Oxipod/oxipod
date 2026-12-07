@@ -4,3 +4,21 @@
 [submodule "repos/oxipod-sys"]
 	path = repos/oxipod-sys
 	url = https://github.com/Oxipod/oxipod-sys.git
+[submodule "repos/oxipod-boot"]
+	path = repos/oxipod-boot
+	url = https://github.com/Oxipod/oxipod-boot.git
+[submodule "repos/oxipod-wm"]
+	path = repos/oxipod-wm
+	url = https://github.com/Oxipod/oxipod-wm.git
+[submodule "repos/oxipod-http"]
+	path = repos/oxipod-http
+	url = https://github.com/Oxipod/oxipod-http.git
+[submodule "repos/oxipod-installer"]
+	path = repos/oxipod-installer
+	url = https://github.com/Oxipod/oxipod-installer.git
+[submodule "repos/oxipod-overlay"]
+	path = repos/oxipod-overlay
+	url = https://github.com/Oxipod/oxipod-overlay.git
+[submodule "repos/oxipod-launcher"]
+	path = repos/oxipod-launcher
+	url = https://github.com/Oxipod/oxipod-launcher.git

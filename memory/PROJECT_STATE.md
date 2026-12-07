@@ -1,8 +1,8 @@
 # Project State — Oxipod
 
 > **Last updated**: 2026-12-06  
-> **Active phase**: Phase 1 — Dual-Mode Boot & Hardware Abstraction (`oxipod-sys`, `oxipod-boot`)  
-> **Overall status**: Phase 1 in progress (50% — `oxipod-sys` implemented, tested, and registered as a submodule; ready for `oxipod-boot`)
+> **Active phase**: Phases 0–4 Completed — Full Ecosystem Verified End-to-End  
+> **Overall status**: All 8 core Oxipod repositories (`oxipod-core`, `oxipod-sys`, `oxipod-boot`, `oxipod-wm`, `oxipod-overlay`, `oxipod-launcher`, `oxipod-http`, `oxipod-installer`) are implemented, tested (`cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test`), registered as submodules, and verified together in a live multi-process `Xvfb` + IPC + HTTP smoke test.
 
 ---
 
@@ -26,15 +26,15 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 | :--- | :---: | :---: | :--- |
 | `oxipod-core` | Yes | Pending | Completed (v0.1.0, tested) |
 | `oxipod-sys` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-boot` | No | Pending | Designed |
-| `oxipod-wm` | No | Pending | Designed |
-| `oxipod-overlay` | No | Pending | Designed |
-| `oxipod-launcher` | No | Pending | Designed |
-| `oxipod-http` | No | Pending | Designed |
-| `oxipod-installer` | No | Pending | Designed |
+| `oxipod-boot` | Yes | Pending | Completed (v0.1.0, tested) |
+| `oxipod-wm` | Yes | Pending | Completed (v0.1.0, Xvfb tested) |
+| `oxipod-overlay` | Yes | Pending | Completed (v0.1.0, tested) |
+| `oxipod-launcher` | Yes | Pending | Completed (v0.1.0, tested) |
+| `oxipod-http` | Yes | Pending | Completed (v0.1.0, tested) |
+| `oxipod-installer` | Yes | Pending | Completed (v0.1.0, tested) |
 
 ---
 
 ## Immediate Next Step
 
-Bootstrap `repos/oxipod-boot` following `.agents/skills/repo-bootstrap/SKILL.md` and complete Phase 1 (`plans/phase-1-boot-and-sys.md`): boot-time mode selector, init-agnostic `ServiceManager` (`systemd` / `OpenRC` / `runit`), explicit mode switching, and `boot.sock` IPC.
+Create the remote repositories under `github.com/Oxipod/*` and push each submodule plus the root superproject when ready, or run `oxipod-installer` on a target `x86_64` or `ARM64` Linux machine.

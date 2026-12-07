@@ -56,3 +56,11 @@ Chronological record of key project decisions. For major architectural decisions
 
 ### [D-015] Root Superproject + Git Submodules Layout
 - **Decision**: The root workspace directory is itself a Git repository (`https://github.com/Oxipod/oxipod.git`), and every individual library/binary repository under `github.com/Oxipod/*` is mounted inside `repos/<name>` as a Git submodule.
+
+### [D-016] Dormant `oxipod-overlayd` (`overlay.sock`) & `oxipod-session` Cold-Hibernation Split
+- **Decision**:
+  - `oxipod-overlay` ships a dormant IPC daemon (`oxipod-overlayd` listening on `overlay.sock`) that keeps zero `gpui`/Vulkan state (`0` MB VRAM) until `oxipod-wm` requests it to show, spawning and reaping the `oxipod-overlay` UI binary on demand.
+  - `oxipod-launcher` ships a lightweight session supervisor (`oxipod-session` listening on `launcher.sock`) separate from the `oxipod-launcher` `gpui` binary so `oxipod-launcher` can exit completely (`0` MB RAM/VRAM) on game launch and be respawned cleanly when the game exits.
+
+### [D-017] `gpui` 0.2.2 Lockfile Pinning & `libxkbcommon-x11` Linker Resolution
+- **Decision**: Binary `gpui` repositories (`oxipod-overlay` and `oxipod-launcher`) commit their `Cargo.lock` pinning `libc 0.2.182` / `nix 0.31.2` / `tempfile 3.20.0` / `tokio 1.44.0` to maintain compatibility with `gpui 0.2.2`'s transitive `xattr 0.2.3` dependency, and include a minimal Linux `build.rs` fallback symlinking `libxkbcommon-x11.so.0` when the unversioned `-dev` symlink is absent.

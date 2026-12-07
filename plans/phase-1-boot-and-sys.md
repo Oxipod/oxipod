@@ -1,6 +1,6 @@
 # Phase 1: Dual-Mode Boot (`oxipod-boot`) & System Layer (`oxipod-sys`)
 
-- **Status**: 🟡 In Progress (50%)
+- **Status**: 🟢 Completed (100%)
 - **Dependencies**: Phase 0 (`oxipod-core`)
 - **Goal**: Implement distro-agnostic hardware/driver abstraction (`x86_64` + `ARM64`) and automatic Gaming vs. Headless Development Mode boot orchestration.
 
@@ -21,19 +21,19 @@
 - [x] Implement `oxipod-sysd` daemon serving `postcard` IPC on `sys.sock`.
 
 ### 1.2 `oxipod-boot` Repository
-- [ ] Bootstrap `repos/oxipod-boot` using the `repo-bootstrap` skill.
-- [ ] Implement boot-time mode selector:
-  - [ ] Check overrides (`/etc/oxipod/boot.toml`, `/proc/cmdline`, temporary mode flag).
-  - [ ] No display connected -> **Development Mode**.
-  - [ ] Display connected -> **Gaming Mode**.
-  - [ ] Preserve boot-time mode on monitor hotplug (never auto-kill running Dev Mode services).
-- [ ] Implement init-agnostic `ServiceManager` trait:
-  - [ ] `systemd` adapter (MVP).
-  - [ ] `OpenRC` and `runit` secondary adapters.
-  - [ ] Start `dev_services` (e.g., `docker`, `sshd`) only in Development Mode and keep them stopped in Gaming Mode.
-  - [ ] Start the X11 gaming stack (`oxipod-wm`, `oxipod-overlay`, `oxipod-launcher`) only in Gaming Mode.
-- [ ] Implement explicit mode switching (`oxipod-boot switch gaming|dev`) and `boot.sock` IPC.
-- [ ] Add integration tests simulating connected and disconnected DRM outputs.
+- [x] Bootstrap `repos/oxipod-boot` using the `repo-bootstrap` skill.
+- [x] Implement boot-time mode selector:
+  - [x] Check overrides (`/etc/oxipod/boot.toml`, `/proc/cmdline`, temporary mode flag).
+  - [x] No display connected -> **Development Mode**.
+  - [x] Display connected -> **Gaming Mode**.
+  - [x] Preserve boot-time mode on monitor hotplug (never auto-kill running Dev Mode services).
+- [x] Implement init-agnostic `ServiceManager` trait:
+  - [x] `systemd` adapter (MVP).
+  - [x] `OpenRC` and `runit` secondary adapters.
+  - [x] Start `dev_services` (e.g., `docker`, `sshd`) only in Development Mode and keep them stopped in Gaming Mode.
+  - [x] Start the X11 gaming stack (`oxipod-wm`, `oxipod-overlay`, `oxipod-launcher`) only in Gaming Mode.
+- [x] Implement explicit mode switching (`oxipod-boot switch gaming|dev`) and `boot.sock` IPC.
+- [x] Add integration tests simulating connected and disconnected DRM outputs.
 
 ---
 
