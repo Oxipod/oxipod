@@ -1,8 +1,8 @@
 # Project State — Oxipod
 
 > **Last updated**: 2026-12-06  
-> **Active phase**: Phase 0 — Foundation, Design, and `oxipod-core`  
-> **Overall status**: Design and engineering standards finalized — ready to bootstrap `oxipod-core`
+> **Active phase**: Phase 1 — Dual-Mode Boot & Hardware Abstraction (`oxipod-sys`, `oxipod-boot`)  
+> **Overall status**: Phase 0 completed (`oxipod-core` implemented, tested, and registered as a submodule) — ready to start Phase 1
 
 ---
 
@@ -24,7 +24,7 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 
 | Repository | Local Repo | GitHub Remote (`Oxipod`) | Status |
 | :--- | :---: | :---: | :--- |
-| `oxipod-core` | No | Pending | Ready to bootstrap |
+| `oxipod-core` | Yes | Pending | Completed (v0.1.0, tested) |
 | `oxipod-sys` | No | Pending | Designed |
 | `oxipod-boot` | No | Pending | Designed |
 | `oxipod-wm` | No | Pending | Designed |
@@ -37,4 +37,4 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 
 ## Immediate Next Step
 
-Bootstrap `repos/oxipod-core` following `.agents/skills/repo-bootstrap/SKILL.md` and implement shared domain types, length-prefixed `postcard` IPC over Unix Domain Sockets, and TOML configuration schemas.
+Bootstrap `repos/oxipod-sys` following `.agents/skills/repo-bootstrap/SKILL.md` and begin Phase 1 (`plans/phase-1-boot-and-sys.md`): hardware discovery (`sysfs` / DRM) and distro-agnostic OS traits.
