@@ -39,6 +39,22 @@ Inspired by the clean, controller-first ergonomics of **SteamOS**, Oxipod brings
 
 ---
 
+## Quick Install (`x86_64` Linux)
+
+Install prebuilt `x86_64` release binaries, optimal hardware drivers (`dnf` / `pacman` / `apt` / `apk` / `zypper`), default configs in `/etc/oxipod/`, and init units (`systemd` / `OpenRC` / `runit`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Oxipod/oxipod/main/install.sh | bash
+```
+
+To also install and enable the optional `oxipod-http` remote Web UI & REST server:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Oxipod/oxipod/main/install.sh | OXIPOD_HTTP=1 bash
+```
+
+---
+
 ## Architecture & Submodules
 
 This root repository (`github.com/Oxipod/oxipod`) acts as the **superproject** containing documentation, brand assets, plans, and agent configuration. Every Oxipod library and binary lives in its own independent GitHub repository under [`github.com/Oxipod`](https://github.com/Oxipod) and is tracked here as a **Git submodule** inside `repos/`.
@@ -100,7 +116,7 @@ git submodule update --init --recursive
 
 ## Roadmap & Status
 
-Oxipod is currently in **Phase 0: Foundation, Design, and `oxipod-core`**. Track live progress in [plans/ROADMAP.md](plans/ROADMAP.md) and [memory/PROJECT_STATE.md](memory/PROJECT_STATE.md).
+Phases 0–4 are completed across all 8 repositories and verified end-to-end. Track details in [plans/ROADMAP.md](plans/ROADMAP.md) and [memory/PROJECT_STATE.md](memory/PROJECT_STATE.md).
 
 ---
 

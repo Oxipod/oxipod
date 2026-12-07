@@ -24,17 +24,17 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 
 | Repository | Local Repo | GitHub Remote (`Oxipod`) | Status |
 | :--- | :---: | :---: | :--- |
-| `oxipod-core` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-sys` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-boot` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-wm` | Yes | Pending | Completed (v0.1.0, Xvfb tested) |
-| `oxipod-overlay` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-launcher` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-http` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-installer` | Yes | Pending | Completed (v0.1.0, tested) |
+| `oxipod-core` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-sys` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-boot` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-wm` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, Xvfb tested) |
+| `oxipod-overlay` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-launcher` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-http` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
+| `oxipod-installer` | Yes | Published (`v0.1.0`) | Completed (v0.1.0, tested) |
 
 ---
 
 ## Immediate Next Step
 
-Create the remote repositories under `github.com/Oxipod/*` and push each submodule plus the root superproject when ready, or run `oxipod-installer` on a target `x86_64` or `ARM64` Linux machine.
+Run `curl -fsSL https://raw.githubusercontent.com/Oxipod/oxipod/main/install.sh | bash` on target `x86_64` hardware (e.g., Fedora Minimal) or add `ARM64` release artifacts.
