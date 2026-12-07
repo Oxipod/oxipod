@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Monochrome minimal mark (currentColor) -->
+  <rect x="28" y="64" width="200" height="128" rx="64" stroke="currentColor" stroke-width="22" />
+  <circle cx="128" cy="128" r="24" fill="currentColor" />
+</svg>

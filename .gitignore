@@ -1,0 +1,12 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Rust build artifacts (in case of root workspace builds)
+/target/
+**/*.rs.bk

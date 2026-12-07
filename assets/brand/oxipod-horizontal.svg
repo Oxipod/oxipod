@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140" fill="none">
+  <rect width="560" height="140" rx="20" fill="#08080A" />
+
+  <!-- Minimal Pod Mark -->
+  <g transform="translate(36, 30)">
+    <rect x="6" y="16" width="88" height="56" rx="28" stroke="#F4F4F5" stroke-width="11" />
+    <circle cx="50" cy="44" r="11" fill="#F97316" />
+  </g>
+
+  <!-- Clean Geometric Wordmark -->
+  <text
+    x="156"
+    y="86"
+    fill="#F4F4F5"
+    font-family="Inter, system-ui, -apple-system, sans-serif"
+    font-size="52"
+    font-weight="600"
+    letter-spacing="3"
+  >oxipod</text>
+</svg>
