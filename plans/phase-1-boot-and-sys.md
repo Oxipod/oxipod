@@ -1,6 +1,6 @@
 # Phase 1: Dual-Mode Boot (`oxipod-boot`) & System Layer (`oxipod-sys`)
 
-- **Status**: ⚪ Pending (0%)
+- **Status**: 🟡 In Progress (50%)
 - **Dependencies**: Phase 0 (`oxipod-core`)
 - **Goal**: Implement distro-agnostic hardware/driver abstraction (`x86_64` + `ARM64`) and automatic Gaming vs. Headless Development Mode boot orchestration.
 
@@ -9,16 +9,16 @@
 ## Tasks
 
 ### 1.1 `oxipod-sys` Repository
-- [ ] Bootstrap `repos/oxipod-sys` using the `repo-bootstrap` skill.
-- [ ] Implement DRM display detection (`/sys/class/drm/card*-*/status`) behind a testable trait.
-- [ ] Implement hardware inventory (GPU PCI/DRM, Wi-Fi, Bluetooth, Audio, CPU/RAM/Temperature).
-- [ ] Implement distro-agnostic backend adapters:
-  - [ ] Wi-Fi (`iwd` preferred, fallback to `NetworkManager` / `wpa_supplicant`).
-  - [ ] Bluetooth (`BlueZ` via `zbus`).
-  - [ ] Audio (`PipeWire` / `ALSA`).
-  - [ ] Power & brightness (CPU governors, backlight, reboot/shutdown/suspend).
-  - [ ] Gamepad discovery (`evdev`) and Guide/Home shortcut listener.
-- [ ] Implement `oxipod-sysd` daemon serving `postcard` IPC on `sys.sock`.
+- [x] Bootstrap `repos/oxipod-sys` using the `repo-bootstrap` skill.
+- [x] Implement DRM display detection (`/sys/class/drm/card*-*/status`) behind a testable trait.
+- [x] Implement hardware inventory (GPU PCI/DRM, Wi-Fi, Bluetooth, Audio, CPU/RAM/Temperature).
+- [x] Implement distro-agnostic backend adapters:
+  - [x] Wi-Fi (`iwd` preferred, fallback to `NetworkManager` / `wpa_supplicant`).
+  - [x] Bluetooth (`BlueZ` via `zbus`).
+  - [x] Audio (`PipeWire` / `ALSA`).
+  - [x] Power & brightness (CPU governors, backlight, reboot/shutdown/suspend).
+  - [x] Gamepad discovery (`evdev`) and Guide/Home shortcut listener.
+- [x] Implement `oxipod-sysd` daemon serving `postcard` IPC on `sys.sock`.
 
 ### 1.2 `oxipod-boot` Repository
 - [ ] Bootstrap `repos/oxipod-boot` using the `repo-bootstrap` skill.

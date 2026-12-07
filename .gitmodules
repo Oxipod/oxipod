@@ -1,3 +1,6 @@
 [submodule "repos/oxipod-core"]
 	path = repos/oxipod-core
 	url = https://github.com/Oxipod/oxipod-core.git
+[submodule "repos/oxipod-sys"]
+	path = repos/oxipod-sys
+	url = https://github.com/Oxipod/oxipod-sys.git

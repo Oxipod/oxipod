@@ -2,7 +2,7 @@
 
 > **Last updated**: 2026-12-06  
 > **Active phase**: Phase 1 — Dual-Mode Boot & Hardware Abstraction (`oxipod-sys`, `oxipod-boot`)  
-> **Overall status**: Phase 0 completed (`oxipod-core` implemented, tested, and registered as a submodule) — ready to start Phase 1
+> **Overall status**: Phase 1 in progress (50% — `oxipod-sys` implemented, tested, and registered as a submodule; ready for `oxipod-boot`)
 
 ---
 
@@ -25,7 +25,7 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 | Repository | Local Repo | GitHub Remote (`Oxipod`) | Status |
 | :--- | :---: | :---: | :--- |
 | `oxipod-core` | Yes | Pending | Completed (v0.1.0, tested) |
-| `oxipod-sys` | No | Pending | Designed |
+| `oxipod-sys` | Yes | Pending | Completed (v0.1.0, tested) |
 | `oxipod-boot` | No | Pending | Designed |
 | `oxipod-wm` | No | Pending | Designed |
 | `oxipod-overlay` | No | Pending | Designed |
@@ -37,4 +37,4 @@ The base **Oxipod** workspace is set up in English, and all core Phase 0 technic
 
 ## Immediate Next Step
 
-Bootstrap `repos/oxipod-sys` following `.agents/skills/repo-bootstrap/SKILL.md` and begin Phase 1 (`plans/phase-1-boot-and-sys.md`): hardware discovery (`sysfs` / DRM) and distro-agnostic OS traits.
+Bootstrap `repos/oxipod-boot` following `.agents/skills/repo-bootstrap/SKILL.md` and complete Phase 1 (`plans/phase-1-boot-and-sys.md`): boot-time mode selector, init-agnostic `ServiceManager` (`systemd` / `OpenRC` / `runit`), explicit mode switching, and `boot.sock` IPC.

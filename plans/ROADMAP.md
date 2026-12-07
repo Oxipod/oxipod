@@ -9,7 +9,7 @@
 | Phase | Name | Repositories | Status | Progress | Detailed Plan |
 | :---: | :--- | :--- | :--- | :---: | :--- |
 | **0** | Foundation, Design, and `oxipod-core` | Workspace, `oxipod-core` | 🟢 Completed | 100% | [phase-0-foundation.md](phase-0-foundation.md) |
-| **1** | Dual-Mode Boot & Hardware Abstraction | `oxipod-sys`, `oxipod-boot` | ⚪ Pending | 0% | [phase-1-boot-and-sys.md](phase-1-boot-and-sys.md) |
+| **1** | Dual-Mode Boot & Hardware Abstraction | `oxipod-sys`, `oxipod-boot` | 🟡 In Progress | 50% | [phase-1-boot-and-sys.md](phase-1-boot-and-sys.md) |
 | **2** | Custom X11 WM & In-Game Overlay | `oxipod-wm`, `oxipod-overlay` | ⚪ Pending | 0% | [phase-2-x11-wm-overlay.md](phase-2-x11-wm-overlay.md) |
 | **3** | Ultra-Lightweight Launcher, Cold-Hibernation & Providers | `oxipod-launcher` | ⚪ Pending | 0% | [phase-3-launcher.md](phase-3-launcher.md) |
 | **4** | Optional HTTP Control Server & Universal Installer | `oxipod-http`, `oxipod-installer` | ⚪ Pending | 0% | [phase-4-http-and-installer.md](phase-4-http-and-installer.md) |
